@@ -1,0 +1,253 @@
+/*
+ * Jacomo Fritzsche – Design System
+ * „Selbstfürsorge für Menschen, die sich kümmern."
+ *
+ * Eine Datei: Tokens (Hell/Dunkel), Typografie, Komponenten.
+ * Einbinden:  <link rel="stylesheet" href="jf-design-system.css">
+ * Dunkelmodus: folgt automatisch dem System; erzwingen mit <html data-theme="dark"> oder "light".
+ * Schrift: Archivo, lokal aus assets/fonts/ (DSGVO-freundlich, keine Google-Verbindung).
+ */
+/* Archivo – lokal gehostet (keine Verbindung zu Google) */
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-ext-400.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-ext-400.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-ext-400.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-ext-400.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(archivo-latin-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* ---------- Tokens ---------- */
+:root {
+  --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Archivo", "Arial Black", sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+}
+
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --surface: #F7F3EC;
+  --surface-raised: #FFFFFF;
+  --surface-sunk: #EDE6DA;
+  --line: #D8CCBB;
+  --ink: #3B2216;
+  --ink-muted: #7A6559;
+  --heading: #613725;
+  --lila: #79329D;
+  --lila-text: #6A2A8A;
+  --lila-soft: #F1E5F7;
+  --on-lila: #FFFFFF;
+  --himmel: #5A7FAD;
+  --hellgruen: #D1DB7B;
+  --tuerkis: #39AABE;
+  --aprikose: #EEF1CF;
+  --himmel-soft: #E4EBF5;
+  --on-himmel: #3B2216;
+  --tuerkis-soft: #DCF0F4;
+  --gruen-soft: #EEF1CF;
+  --braun: #613725;
+  --link: #6A2A8A;
+  --focus: #79329D;
+}
+
+@media not all {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface: #0E211A;
+    --surface-raised: #152C23;
+    --surface-sunk: #1C362B;
+    --line: #2F4A3E;
+    --ink: #F5EEE3;
+    --ink-muted: #B3C4BA;
+    --lila: #B9A6FF;
+    --lila-text: #C4B4FF;
+    --lila-soft: #2C2A4F;
+    --on-lila: #0E211A;
+    --himmel: #9FD3FF;
+    --hellgruen: #B4EDA0;
+    --tuerkis: #4FD3CB;
+    --aprikose: #3F2A20;
+    --himmel-soft: #16324A;
+    --on-himmel: #0F3B2C;
+    --link: var(--lila-text);
+    --focus: var(--lila);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #0E211A;
+  --surface-raised: #152C23;
+  --surface-sunk: #1C362B;
+  --line: #2F4A3E;
+  --ink: #F5EEE3;
+  --ink-muted: #B3C4BA;
+  --lila: #B9A6FF;
+  --lila-text: #C4B4FF;
+  --lila-soft: #2C2A4F;
+  --on-lila: #0E211A;
+  --himmel: #9FD3FF;
+  --hellgruen: #B4EDA0;
+  --tuerkis: #4FD3CB;
+  --aprikose: #3F2A20;
+  --himmel-soft: #16324A;
+  --on-himmel: #0F3B2C;
+  --link: var(--lila-text);
+  --focus: var(--lila);
+}
+
+/* ---------- Typografie ---------- */
+.jf-display { font-family:var(--font-display); font-size:64px; line-height:60px; font-weight:800; letter-spacing:-0.02em; }
+.jf-h1 { font-family:var(--font-display); font-size:44px; line-height:46px; font-weight:800; letter-spacing:-0.015em; }
+.jf-h2 { font-family:var(--font-display); font-size:30px; line-height:34px; font-weight:800; }
+.jf-h3 { font-family:var(--font-display); font-size:21px; line-height:26px; font-weight:700; }
+.jf-lead { font-family:var(--font-sans); font-size:20px; line-height:30px; font-weight:500; }
+.jf-body { font-family:var(--font-sans); font-size:17px; line-height:27px; font-weight:400; }
+.jf-small { font-family:var(--font-sans); font-size:14px; line-height:20px; font-weight:400; }
+.jf-eyebrow { font-family:var(--font-sans); font-size:13px; line-height:16px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
+
+/* ---------- Komponenten ---------- */
+body { margin:0; -webkit-font-smoothing:antialiased; font-family:var(--font-sans); background:var(--surface); color:var(--ink); font-size:17px; line-height:27px; }
+.jf-row { display:flex; flex-wrap:wrap; gap:var(--space-3); align-items:center; padding:var(--space-6); }
+.jf-pad { padding:var(--space-6); }
+.jf-btn { font:inherit; font-weight:700; font-size:16px; height:48px; padding:0 var(--space-6); border-radius:var(--radius-pill); border:2px solid var(--lila); background:var(--lila); color:var(--on-lila); cursor:pointer; display:inline-flex; align-items:center; gap:var(--space-2); text-decoration:none; }
+.jf-btn--outline { background:transparent; color:var(--lila-text); border-color:var(--lila-text); }
+.jf-btn--signal { background:var(--himmel); border-color:var(--himmel); color:var(--on-himmel); }
+.jf-btn:focus-visible, .jf-input:focus-visible { outline:2px solid var(--focus); outline-offset:2px; }
+.jf-tag { display:inline-block; font-size:13px; line-height:16px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:var(--space-1) var(--space-2); border-radius:var(--radius-sm); background:var(--lila-soft); color:var(--lila-text); }
+.jf-tag--gruen { background:var(--hellgruen); color:var(--on-himmel); }
+.jf-tag--tuerkis { background:var(--tuerkis); color:var(--on-himmel); }
+.jf-tag--neutral { background:var(--surface-sunk); color:var(--ink); }
+.jf-eyebrow { font-size:13px; line-height:16px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--lila-text); margin:0 0 var(--space-2); }
+.jf-card { background:var(--surface-raised); border:1px solid var(--line); border-radius:var(--radius-md); overflow:hidden; max-width:320px; }
+.jf-card__media { height:120px; background:linear-gradient(135deg,var(--tuerkis) 0 55%,var(--hellgruen) 55% 100%); position:relative; }
+.jf-card__body { padding:var(--space-6); }
+.jf-card__title { font-family:var(--font-display); font-weight:800; font-size:21px; line-height:26px; margin:var(--space-2) 0; }
+.jf-card__meta { font-size:14px; line-height:20px; color:var(--ink-muted); margin:0; }
+.jf-quote { background:var(--himmel-soft); border-radius:var(--radius-lg); padding:var(--space-8); max-width:620px; }
+.jf-quote p { font-family:var(--font-display); font-weight:800; font-size:26px; line-height:32px; margin:0 0 var(--space-4); }
+.jf-quote cite { font-style:normal; font-size:14px; color:var(--ink-muted); }
+.jf-banner { background:var(--lila); color:var(--on-lila); border-radius:var(--radius-lg); padding:var(--space-8); max-width:720px; }
+.jf-banner h2 { font-family:var(--font-display); font-weight:800; font-size:30px; line-height:34px; margin:0 0 var(--space-3); }
+.jf-banner .jf-btn { background:var(--on-lila); color:var(--lila); border-color:var(--on-lila); }
+.jf-banner--tuerkis { background:var(--tuerkis); color:var(--on-himmel); }
+.jf-banner--tuerkis .jf-btn { background:var(--lila); color:var(--on-lila); border-color:var(--lila); }
+.jf-banner--aprikose { background:var(--aprikose); color:var(--ink); }
+.jf-banner--aprikose .jf-btn { background:var(--lila); color:var(--on-lila); border-color:var(--lila); }
+.jf-section--aprikose { background:var(--aprikose); }
+.jf-pause { display:inline-flex; align-items:center; gap:var(--space-3); background:var(--himmel); color:var(--on-himmel); font-weight:800; font-size:16px; padding:var(--space-3) var(--space-6) var(--space-3) var(--space-4); border-radius:var(--radius-pill); border:0; font-family:inherit; cursor:pointer; }
+.jf-pause__icon { display:inline-flex; gap:4px; align-items:flex-end; height:18px; }
+.jf-pause__icon i { display:block; width:5px; border-radius:var(--radius-pill); background:currentColor; }
+.jf-field { display:flex; flex-direction:column; gap:var(--space-2); max-width:420px; }
+.jf-field label { font-size:14px; font-weight:700; }
+.jf-input { font:inherit; height:48px; padding:0 var(--space-4); border:2px solid var(--line); border-radius:var(--radius-sm); background:var(--surface-raised); color:var(--ink); }
+.jf-input::placeholder { color:var(--ink-muted); }
+.jf-hero { padding:var(--space-8) var(--space-6); max-width:760px; }
+.jf-hero h1 { font-family:var(--font-display); font-weight:800; font-size:44px; line-height:46px; letter-spacing:-.015em; margin:0 0 var(--space-4); }
+.jf-hero h1 mark { background:var(--hellgruen); color:var(--on-himmel); padding:0 .12em; }
+.jf-hero p:not(.jf-eyebrow) { font-size:20px; line-height:30px; font-weight:500; color:var(--ink-muted); margin:0 0 var(--space-6); max-width:56ch; }
+
+/* ---------- Ergänzungen für den Einsatz auf der Website ---------- */
+*, *::before, *::after { box-sizing:border-box; }
+a { color:var(--link); text-underline-offset:3px; }
+.jf-container { max-width:1120px; margin:0 auto; padding:0 var(--space-4); }
+.jf-section { padding:var(--space-16) 0; }
+.jf-section--sunk { background:var(--surface-sunk); }
+.jf-grid { display:grid; gap:var(--space-6); grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+.jf-pause--fixed { position:fixed; right:var(--space-4); bottom:var(--space-4); z-index:50; }
+.jf-logo { display:inline-flex; align-items:center; gap:var(--space-3); color:var(--lila); text-decoration:none; font-family:var(--font-display); font-weight:800; font-size:20px; }
+.jf-logo svg { width:40px; height:40px; }
+.jf-logo span { color:var(--ink); }
+@media (min-width:768px) { .jf-section { padding:var(--space-24) 0; } .jf-container { padding:0 var(--space-8); } }
+@media (max-width:600px) {
+  .jf-hero h1 { font-size:34px; line-height:38px; }
+  .jf-display { font-size:44px; line-height:44px; }
+  .jf-h1 { font-size:34px; line-height:38px; }
+  .jf-banner, .jf-quote { padding:var(--space-6); }
+}
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; animation:none !important; } }
